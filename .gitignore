@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Mac
+.DS_Store
+
+# Build artifacts
+build_dist/
+russian_bench.pyz
+
+# Generated files
+*.ics
